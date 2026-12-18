@@ -1,0 +1,23 @@
+{
+  "GATOSGH": {
+    "Title": "그레이호크 달력",
+    "Date": "CY {year}년 {month}({number}월) {day}일 · {weekday}",
+    "DateFestival": "CY {year}년 {month} {day}일째 · {weekday}",
+    "DaysToFull": "보름까지 {days}일",
+    "FullToday": "오늘 보름",
+    "Back1h": "1시간 되돌리기",
+    "Fwd1h": "1시간 흐르게 하기",
+    "Fwd8h": "8시간 흐르게 하기 (휴식)",
+    "Fwd1d": "하루 흐르게 하기",
+    "Announce": "오늘 날짜를 채팅에 알리기",
+    "SetDate": "달력 날짜 맞추기",
+    "SetDateHint": "지금 이 순간이 아래 날짜가 되도록 달력을 맞춥니다. 월드 시간은 흐르지 않으므로 버프·효과 지속시간에는 영향이 없습니다. 시간이 실제로 흘러야 할 때는 +1h/+8h/+1d 버튼을 쓰세요.",
+    "Year": "연도 (CY)",
+    "Month": "달",
+    "Day": "일",
+    "Time": "시각",
+    "Festival": "축제",
+    "Apply": "적용",
+    "BadDay": "{month}은(는) 1일부터 {max}일까지입니다."
+  }
+}

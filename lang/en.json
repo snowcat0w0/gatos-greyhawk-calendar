@@ -1,0 +1,23 @@
+{
+  "GATOSGH": {
+    "Title": "Greyhawk Calendar",
+    "Date": "{month} {day}, {year} CY · {weekday}",
+    "DateFestival": "{month} day {day}, {year} CY · {weekday}",
+    "DaysToFull": "{days} days to full",
+    "FullToday": "full tonight",
+    "Back1h": "Rewind 1 hour",
+    "Fwd1h": "Advance 1 hour",
+    "Fwd8h": "Advance 8 hours (rest)",
+    "Fwd1d": "Advance 1 day",
+    "Announce": "Post today's date to chat",
+    "SetDate": "Set calendar date",
+    "SetDateHint": "Aligns the calendar so this moment reads as the date below. World time does not pass, so buff and effect durations are untouched. Use the +1h/+8h/+1d buttons when time should actually pass.",
+    "Year": "Year (CY)",
+    "Month": "Month",
+    "Day": "Day",
+    "Time": "Time",
+    "Festival": "festival",
+    "Apply": "Apply",
+    "BadDay": "{month} runs from day 1 to {max}."
+  }
+}

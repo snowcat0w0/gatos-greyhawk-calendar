@@ -1,0 +1,36 @@
+{
+  "id": "gatos-greyhawk-calendar",
+  "title": "Gato's Greyhawk Calendar",
+  "description": "그레이호크 공통력(CY) 달력. 28일짜리 달 12개 + 7일짜리 축제 4개(1년 364일), 요일·계절·루나/셀레네 위상을 플레이어 목록 위에 표시합니다. 날짜를 맞출 때는 월드 시간을 건드리지 않아 버프 지속시간이 그대로 유지되고, GM의 +1h/+1d 버튼은 실제로 시간을 흐르게 합니다. 시스템 무관.",
+  "version": "0.2.0",
+  "authors": [
+    {
+      "name": "jesun"
+    }
+  ],
+  "url": "https://github.com/snowcat0w0/gatos-greyhawk-calendar",
+  "manifest": "https://raw.githubusercontent.com/snowcat0w0/gatos-greyhawk-calendar/master/module.json",
+  "download": "https://github.com/snowcat0w0/gatos-greyhawk-calendar/releases/download/v0.2.0/gatos-greyhawk-calendar.zip",
+  "compatibility": {
+    "minimum": "13",
+    "verified": "13"
+  },
+  "esmodules": [
+    "scripts/module.js"
+  ],
+  "styles": [
+    "styles/calendar.css"
+  ],
+  "languages": [
+    {
+      "lang": "en",
+      "name": "English",
+      "path": "lang/en.json"
+    },
+    {
+      "lang": "ko",
+      "name": "한국어",
+      "path": "lang/ko.json"
+    }
+  ]
+}

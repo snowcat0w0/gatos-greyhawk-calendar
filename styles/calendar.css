@@ -1,0 +1,38 @@
+/* Gato's Greyhawk Calendar */
+#gatos-gh-calendar {
+  pointer-events: auto;
+  /* #ui-left-column-1 is only as wide as the collapsed player list (72px): size to content and overflow right. */
+  align-self: flex-start;
+  width: max-content;
+  max-width: 340px;
+  margin-bottom: 6px;
+  padding: 6px 10px;
+  white-space: nowrap;
+  color: var(--color-light-1, #f0f0e0);
+  background: rgba(11, 10, 19, 0.75);
+  border: 1px solid var(--color-cool-4, #302831);
+  border-radius: 8px;
+  box-shadow: 0 0 6px rgba(0, 0, 0, 0.6);
+  font-size: var(--font-size-13, 13px);
+  line-height: 1.35;
+}
+#gatos-gh-calendar.floating { position: fixed; left: 16px; bottom: 120px; z-index: 50; }
+#gatos-gh-calendar.festival { border-color: #c9a24a; }
+#gatos-gh-calendar .gh-date { font-weight: 600; }
+#gatos-gh-calendar.festival .gh-date { color: #f2d27a; }
+#gatos-gh-calendar .gh-sub { display: flex; align-items: center; gap: 8px; margin-top: 2px; opacity: 0.9; }
+#gatos-gh-calendar .gh-sub .time { font-variant-numeric: tabular-nums; }
+#gatos-gh-calendar .gh-sub .season { padding: 0 6px; border-radius: 4px; background: rgba(255, 255, 255, 0.1); }
+#gatos-gh-calendar .gh-sub .moons { display: flex; gap: 6px; margin-left: auto; }
+#gatos-gh-calendar .moon small { margin-left: 2px; font-size: 11px; opacity: 0.8; }
+#gatos-gh-calendar .gh-controls { display: flex; gap: 3px; margin-top: 5px; }
+#gatos-gh-calendar .gh-controls button {
+  flex: 1 1 auto;
+  min-width: 0;
+  height: 22px;
+  padding: 0 4px;
+  font-size: 11px;
+  line-height: 1;
+}
+.gatos-gh-dialog .form-group input[type="number"] { max-width: 6em; }
+.gatos-gh-dialog .hint { font-size: 12px; opacity: 0.85; }
